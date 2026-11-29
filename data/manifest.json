@@ -467,23 +467,23 @@
   },
   {
    "path": "data/quran.sqlite.gz",
-   "bytes": 20445859,
-   "sha256": "6d46bd6a8cf3bc574153b0a726ceaeb64fdca6fcc721b627f4291a0669a1296e"
+   "bytes": 20443139,
+   "sha256": "bd20b027791e4aacc7b6061da67e7c9c949b49bb5b10d20a040feec55a1021f2"
   },
   {
    "path": "data/reports/COMPARISON.md",
-   "bytes": 43943,
-   "sha256": "b11c8991186568c46f798ffff79bbce9c9eaca01be9c6f31929006e02e94b407"
+   "bytes": 43935,
+   "sha256": "1b4e10ce41f46bea35eb89df0b68a03628bc8e86c7c72fcd014257bb9eff8371"
   },
   {
    "path": "data/reports/agreement-matrix.csv",
    "bytes": 974,
-   "sha256": "337d36e81553da1a1c95466ad0c7753e3d2453d84a67061d869e3d23ed6963fc"
+   "sha256": "bf7cff324c56e100381bd6e8764e3d8e5a183ec725c510614c3a4f54c97d4f91"
   },
   {
    "path": "data/reports/compare.html",
-   "bytes": 2070889,
-   "sha256": "efcd99376e6d9ae239d6c54b060321f5f768e974eb5d05f4325f36d76959f541"
+   "bytes": 2068569,
+   "sha256": "1b380340fdb6114ee47b67439cf79b3cfabb5b0c2081e5dc44473ebd58981544"
   },
   {
    "path": "data/reports/rasm-variants.md",
@@ -497,18 +497,18 @@
   },
   {
    "path": "data/reports/variants.csv",
-   "bytes": 11898842,
-   "sha256": "e2d61b00d4a6a92b615660942a24c5830f6ada3d89bb9e8a7298a79a687a029b"
+   "bytes": 11820810,
+   "sha256": "86b621f35409e109e48aec514565926e9fc4d70acf8bf993955466fbb97d18d9"
   },
   {
    "path": "data/word-index.csv",
-   "bytes": 18721559,
-   "sha256": "c52f0e79bbdd399276b04275db505ce82f045f5d9b4b9aae0ac26e4077e2a680"
+   "bytes": 18687543,
+   "sha256": "5a9f19a02a2c3490a136b3cd9338d00e54a6052c29aab0c338593b7a666362de"
   },
   {
    "path": "data/word-index.json",
-   "bytes": 50679879,
-   "sha256": "964fdeb393e155be0343e568f9b9a07b08eebf470cedeb816a47234f8d7b6c0c"
+   "bytes": 50645863,
+   "sha256": "7cbe8c24f78d388fe696b32b3037d7af255f21e5107c7389f8ba36957eda3c11"
   }
  ]
 }

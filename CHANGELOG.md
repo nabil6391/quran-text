@@ -142,6 +142,18 @@ This project has not had a tagged release yet; everything below is unreleased.
 
 ### Data
 
+- **Dūrī's open tanwīn folds the right way round.** The 2022 (V20) file writes
+  open tanwīn al-fatḥ as `U+0657` and al-ḍamm as `U+065E`; `NOTATION_FOLD` had
+  the two swapped, so `folded` turned هُدٗى into هُدࣱى, a spelling no riwāyah
+  has. Against the other six riwāyāt on the same words, `U+0657` stands where
+  they write `U+08F0` 17,389 times, and `U+065E` where they write `U+08F1`
+  10,791 times. **4,252 words move from `diacritic_variant` to `identical`**
+  (40,626 → 44,878). Same-qiraah agreement rises by about six points for every
+  pair that includes Dūrī, and the cross-release check now finds 2 āyāt of
+  Ḥafṣ with a difference in marks or vowels, down from 2,819. Changed: `folded`
+  and `status` in the word index, `variants.csv`, the reports and
+  `quran.sqlite.gz`. The muṣḥaf files and `words` are untouched (#67, reported
+  by a contributor aligning the seven riwāyāt for a speech dataset).
 - **Warsh's 13 sajdah words re-attach to what the release prints.** The release
   writes the ṣaḥḥa before ۩ (`يَسْجُدُونَ࣌۩`); `marks` listed ۩ first, so
   following the file's own re-attaching rule gave a token the release never

@@ -17,7 +17,7 @@ from qurantext.align import (WRITTEN_JOINED, Column, _distribute,  # noqa: E402
 from qurantext.build import (STATUS_ALIF, STATUS_IDENTICAL,     # noqa: E402
                             STATUS_RASM, Word,
                             classify)
-from qurantext.normalize import (forms, pointed, rasm, rasm_plene,  # noqa: E402
+from qurantext.normalize import (fold_notation, forms, pointed, rasm, rasm_plene,  # noqa: E402
                                 plain, split_by_rasm, split_trailing_signs,
                                 unpositioned)
 from qurantext.report import _difference_is_length                 # noqa: E402
@@ -86,6 +86,16 @@ class TestNormalize(unittest.TestCase):
         # it is recited, so مَٰلِكِ and مَلِكِ stay two qiraahs of one rasm.
         self.assertNotEqual(pointed("مَٰلِكِ"), pointed("مَلِكِ"))
         self.assertEqual(pointed("مَٰلِكِ"), "مالك")
+
+    def test_v2_open_tanwin_folds_to_the_tanwin_it_writes(self):
+        # Dūrī's 2022 (V20) file reuses U+0657 for open tanwīn al-fatḥ and U+065E
+        # for al-ḍamm.  Folded the other way round, هُدٗى became هُدࣱى, a spelling
+        # no riwāyah has, and 4,250 words differed only in Dūrī's notation (#67).
+        self.assertEqual(fold_notation("هُدٗى"), fold_notation("هُدࣰى"))
+        self.assertEqual(fold_notation("مَرَضٗا"), fold_notation("مَرَضࣰا"))
+        self.assertEqual(fold_notation("عَظِيمٞ"), fold_notation("عَظِيمࣱ"))
+        self.assertEqual(fold_notation("شَيۡءٖ"), fold_notation("شَيۡءࣲ"))
+        self.assertNotEqual(fold_notation("هُدٗى"), fold_notation("هُدࣱى"))
 
     def test_a_dagger_on_an_alef_already_there_adds_nothing(self):
         self.assertEqual(pointed("ءَامَنُواْ"), pointed("اٰمَنُواْ"))
